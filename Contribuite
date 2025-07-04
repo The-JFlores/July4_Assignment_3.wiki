@@ -1,0 +1,46 @@
+# 🤝 How to Contribute to Lucy
+
+We’re excited that you want to contribute to **Lucy**! This project is open to developers of all levels, and contributions of any kind are welcome — whether it's fixing a bug, adding a feature, or improving the documentation.
+
+---
+
+## 🧭 Steps to Contribute
+
+1. **Fork** this repository  
+2. **Clone** the forked repo to your local machine  
+3. Create a new branch:  
+   ```bash
+   git checkout -b feature-your-feature-name
+   4. Make your changes and **commit** them:  
+   ```bash
+   git commit -m "Add feature: your feature name" ```
+   5. Push your branch to GitHub:  
+   ```bash
+   git push origin feature-your-feature-name```
+   6. Open a **Pull Request** on the original repository
+
+---
+
+## 🧼 Contribution Guidelines
+
+- Follow clean code practices  
+- Use meaningful commit messages  
+- Test your changes if possible  
+- Be respectful and constructive in discussions  
+- Ask questions if you’re unsure — we’re here to help!
+
+---
+
+## 💬 Want to help but don’t know how?
+
+Check the **Issues** tab — we often label issues as:
+
+- `good first issue` 🟢  
+- `help wanted` 🙌  
+- `documentation` 📝  
+
+These are perfect places to start!
+
+---
+
+> Every contribution, no matter how small, makes Lucy better for everyone.
