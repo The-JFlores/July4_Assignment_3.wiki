@@ -1,6 +1,6 @@
 # 📘 Lucy Wiki
 
 - 🏠 [Home](Home)
-- ℹ️ [About Lucy](About)
-- 🤝 [How to Contribute](YOU_DECIDE)
+- ℹ️ [About](About)
+- 🤝 [Contribute](Contribute)
 - 📬 [Contact](Contact)
