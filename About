@@ -1,0 +1,36 @@
+# 🧠 About Lucy
+
+**Lucy** is a smart voice assistant built to run entirely on your local machine, without sending any data to the cloud. It was designed to help users stay productive while maintaining full control over their privacy.
+
+---
+
+## 🌱 Why Lucy?
+
+Most digital assistants today rely on internet access and centralized servers, which raises concerns about privacy and data collection. Lucy was created as an alternative:
+
+- No internet connection required  
+- Fully offline voice recognition  
+- Lightweight and fast  
+- Open-source and customizable
+
+---
+
+## 💡 Core Concepts
+
+- **Privacy-first**: Your data stays with you  
+- **Voice-powered**: Control tasks and reminders using natural voice commands  
+- **Offline productivity**: Organize your day without depending on the cloud  
+- **Community-driven**: Built to grow with the help of open-source contributors
+
+---
+
+## 🚧 Future Roadmap
+
+- Multilingual voice support  
+- Smart integrations with local calendars and apps  
+- Voice-controlled email and message drafting  
+- Visual interface using Electron (planned)
+
+---
+
+> Lucy isn’t just another assistant — it’s your offline productivity partner.
